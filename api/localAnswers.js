@@ -13,6 +13,21 @@ export function getLocalAnswer(query) {
 
   const q = query.toLowerCase().trim();
 
+    // =========================================================
+    // GREETINGS
+    // =========================================================
+
+    if (
+      q === "hi" ||
+      q === "hello" ||
+      q === "hey" ||
+      q === "hi there" ||
+      q === "hello there" ||
+      q === "hey there"
+    ) {
+        return "Hi! 👋 I'm Asjad's portfolio assistant. Ask me anything about his skills, projects, experience, education, or background.";
+    }
+
   // =========================================================
   // SKILLS / TECHNOLOGIES
   // =========================================================
